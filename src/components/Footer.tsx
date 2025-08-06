@@ -34,7 +34,7 @@ const Footer = () => {
               <img 
                 src="/lovable-uploads/ecc4ec53-308a-48b1-a723-ba221e156b24.png" 
                 alt="Zip Kids" 
-                className="h-12 w-auto brightness-0 invert"
+                className="h-12 w-auto"
               />
             </div>
             <p className="text-background/80 mb-4 leading-relaxed">
