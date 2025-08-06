@@ -55,7 +55,9 @@ const Header = () => {
               <button
                 key={item.href}
                 onClick={() => scrollToSection(item.href)}
-                className="text-white hover:text-primary font-medium transition-colors duration-200 relative group"
+                className={`${
+                  isScrolled ? 'text-foreground' : 'text-white'
+                } hover:text-primary font-medium transition-colors duration-200 relative group`}
               >
                 {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-primary group-hover:w-full transition-all duration-300"></span>
@@ -67,7 +69,9 @@ const Header = () => {
           <Button
             variant="ghost"
             size="icon"
-            className="lg:hidden text-white hover:text-primary"
+            className={`lg:hidden ${
+              isScrolled ? 'text-foreground hover:text-primary' : 'text-white hover:text-primary'
+            }`}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -82,7 +86,7 @@ const Header = () => {
                 <button
                   key={item.href}
                   onClick={() => scrollToSection(item.href)}
-                  className="block w-full text-left px-3 py-2 text-white hover:text-primary hover:bg-muted rounded-md transition-colors"
+                  className="block w-full text-left px-3 py-2 text-foreground hover:text-primary hover:bg-muted rounded-md transition-colors"
                 >
                   {item.label}
                 </button>
