@@ -1,3 +1,4 @@
+
 import { useState } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -73,10 +74,10 @@ const Contact = () => {
       </div>
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
             Entre em <span className="bg-gradient-primary bg-clip-text text-transparent">Contato</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto">
             Estamos aqui para atender você da melhor forma possível
           </p>
         </div>
@@ -155,7 +156,7 @@ const Contact = () => {
                   </div>
                   <div className="flex-1">
                     <h4 className="font-bold text-foreground mb-1">WhatsApp</h4>
-                    <p className="text-muted-foreground text-sm mb-3">(96) 99177-6804</p>
+                    <p className="text-card-foreground text-sm mb-3">(96) 99177-6804</p>
                     <Button 
                       onClick={openWhatsApp}
                       size="sm"
@@ -176,7 +177,7 @@ const Contact = () => {
                   </div>
                   <div className="flex-1">
                     <h4 className="font-bold text-foreground mb-1">Instagram</h4>
-                    <p className="text-muted-foreground text-sm mb-3">@zipkids2021</p>
+                    <p className="text-card-foreground text-sm mb-3">@zipkids2021</p>
                     <Button 
                       onClick={openInstagram}
                       size="sm"
@@ -197,7 +198,7 @@ const Contact = () => {
                   </div>
                   <div className="flex-1">
                     <h4 className="font-bold text-foreground mb-1">Email</h4>
-                    <p className="text-muted-foreground text-sm mb-3">fabiola.ljari@hotmail.com</p>
+                    <p className="text-card-foreground text-sm mb-3">fabiola.ljari@hotmail.com</p>
                     <Button 
                       onClick={sendEmail}
                       size="sm"

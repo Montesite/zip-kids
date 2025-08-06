@@ -1,3 +1,4 @@
+
 import { Heart, Instagram, MessageCircle, Mail, MapPin } from 'lucide-react';
 
 const Footer = () => {
@@ -37,19 +38,19 @@ const Footer = () => {
                 className="h-12 w-auto"
               />
             </div>
-            <p className="text-background/80 mb-4 leading-relaxed">
+            <p className="text-white/80 mb-4 leading-relaxed">
               Desde 2021 vestindo famílias com amor. Oferecemos moda infantil, juvenil e adulta, 
               perfumaria e produtos para casa com qualidade e sustentabilidade.
             </p>
             <div className="flex items-center space-x-2 text-brand-green">
               <Heart className="w-4 h-4" />
-              <span className="text-sm font-medium">"Vestindo com Amor"</span>
+              <span className="text-sm font-medium text-white">"Vestindo com Amor"</span>
             </div>
           </div>
 
           {/* Links Rápidos */}
           <div>
-            <h3 className="text-lg font-bold mb-4 text-background">Links Rápidos</h3>
+            <h3 className="text-lg font-bold mb-4 text-white">Links Rápidos</h3>
             <ul className="space-y-2">
               {[
                 { href: '#inicio', label: 'Início' },
@@ -62,7 +63,7 @@ const Footer = () => {
                 <li key={link.href}>
                   <button
                     onClick={() => scrollToSection(link.href)}
-                    className="text-background/80 hover:text-brand-green transition-colors text-sm"
+                    className="text-white/80 hover:text-brand-green transition-colors text-sm"
                   >
                     {link.label}
                   </button>
@@ -73,11 +74,11 @@ const Footer = () => {
 
           {/* Contato */}
           <div>
-            <h3 className="text-lg font-bold mb-4 text-background">Contato</h3>
+            <h3 className="text-lg font-bold mb-4 text-white">Contato</h3>
             <div className="space-y-3">
               <div className="flex items-start space-x-3">
                 <MapPin className="w-4 h-4 text-brand-blue mt-1 flex-shrink-0" />
-                <div className="text-sm text-background/80">
+                <div className="text-sm text-white/80">
                   Rua Madre Paulina, 240<br />
                   Nova Esperança<br />
                   Laranjal do Jari - AP
@@ -86,18 +87,18 @@ const Footer = () => {
               
               <div className="flex items-center space-x-3">
                 <MessageCircle className="w-4 h-4 text-brand-green flex-shrink-0" />
-                <span className="text-sm text-background/80">(96) 99177-6804</span>
+                <span className="text-sm text-white/80">(96) 99177-6804</span>
               </div>
               
               <div className="flex items-center space-x-3">
                 <Mail className="w-4 h-4 text-brand-yellow flex-shrink-0" />
-                <span className="text-sm text-background/80">fabiola.ljari@hotmail.com</span>
+                <span className="text-sm text-white/80">fabiola.ljari@hotmail.com</span>
               </div>
             </div>
 
             {/* Redes Sociais */}
             <div className="mt-6">
-              <h4 className="text-sm font-medium mb-3 text-background">Siga-nos</h4>
+              <h4 className="text-sm font-medium mb-3 text-white">Siga-nos</h4>
               <div className="flex space-x-3">
                 <button
                   onClick={openWhatsApp}
@@ -126,12 +127,12 @@ const Footer = () => {
         </div>
 
         {/* Linha de separação */}
-        <div className="border-t border-background/20 mt-8 pt-8">
+        <div className="border-t border-white/20 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <div className="text-sm text-background/60">
+            <div className="text-sm text-white/60">
               © {currentYear} F. Vasconcelos de Souza dos Santos Ltda. Todos os direitos reservados.
             </div>
-            <div className="text-sm text-background/60">
+            <div className="text-sm text-white/60">
               Desenvolvido com <Heart className="w-4 h-4 text-brand-pink inline mx-1" /> para a Zip Kids
             </div>
           </div>

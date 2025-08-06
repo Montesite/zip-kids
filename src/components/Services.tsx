@@ -1,3 +1,4 @@
+
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Baby, Users, Sparkles, Home, MessageCircle } from 'lucide-react';
@@ -55,10 +56,10 @@ const Services = () => {
       </div>
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
             Nossos <span className="bg-gradient-primary bg-clip-text text-transparent">Serviços</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto">
             Oferecemos uma ampla variedade de produtos para toda a família
           </p>
         </div>
@@ -73,10 +74,10 @@ const Services = () => {
                   </div>
                   <div className="flex-1">
                     <h3 className="text-xl font-bold mb-3 text-foreground">{service.title}</h3>
-                    <p className="text-muted-foreground mb-4">{service.description}</p>
+                    <p className="text-card-foreground mb-4">{service.description}</p>
                     <ul className="space-y-2">
                       {service.features.map((feature, featureIndex) => (
-                        <li key={featureIndex} className="flex items-center text-sm text-muted-foreground">
+                        <li key={featureIndex} className="flex items-center text-sm text-card-foreground">
                           <div className={`w-2 h-2 rounded-full mr-3 ${service.color.replace('text-', 'bg-')}`}></div>
                           {feature}
                         </li>

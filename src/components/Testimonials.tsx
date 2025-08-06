@@ -1,3 +1,4 @@
+
 import { Card, CardContent } from '@/components/ui/card';
 import { Star, Quote } from 'lucide-react';
 
@@ -59,10 +60,10 @@ const Testimonials = () => {
       </div>
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
             O que nossos <span className="bg-gradient-primary bg-clip-text text-transparent">Clientes</span> dizem
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto">
             Depoimentos reais de quem confia na qualidade e no carinho da Zip Kids
           </p>
         </div>
@@ -77,7 +78,7 @@ const Testimonials = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-foreground">{testimonial.name}</h4>
-                    <p className="text-sm text-muted-foreground">{testimonial.role}</p>
+                    <p className="text-sm text-card-foreground">{testimonial.role}</p>
                   </div>
                 </div>
                 
@@ -89,7 +90,7 @@ const Testimonials = () => {
 
                 <div className="relative">
                   <Quote className="w-6 h-6 text-brand-blue/30 absolute -top-2 -left-1" />
-                  <p className="text-muted-foreground italic pl-4">
+                  <p className="text-card-foreground italic pl-4">
                     "{testimonial.content}"
                   </p>
                 </div>

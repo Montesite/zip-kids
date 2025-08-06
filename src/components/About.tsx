@@ -1,3 +1,4 @@
+
 import { Card, CardContent } from '@/components/ui/card';
 import { Heart, Leaf, Star, Users } from 'lucide-react';
 
@@ -41,18 +42,18 @@ const About = () => {
       </div>
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
             Sobre a <span className="bg-gradient-primary bg-clip-text text-transparent">Zip Kids</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto">
             Uma história de amor pela moda e dedicação aos nossos clientes
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-foreground">Nossa História</h3>
-            <div className="space-y-4 text-muted-foreground">
+            <h3 className="text-2xl font-bold text-white">Nossa História</h3>
+            <div className="space-y-4 text-white/80">
               <p>
                 Em <strong className="text-primary">2021</strong>, iniciamos o sonho de trabalhar com vendas de roupas 
                 voltado para o público infantil. Durante anos, nos dedicamos exclusivamente a esse segmento, 
@@ -61,7 +62,7 @@ const About = () => {
               <p>
                 Em <strong className="text-primary">2024</strong>, renovamos nosso ambiente e expandimos nosso público-alvo. 
                 Começamos a vender também perfumaria e roupas juvenis e adultas, uma decisão que tem dado 
-                super certo e nos permitiu atender toda a família.
+                super certo e nos permitido atender toda a família.
               </p>
               <p>
                 Hoje, oferecemos uma ampla gama de produtos: <strong>roupas infantis, juvenis e adultas</strong>, 
@@ -87,7 +88,7 @@ const About = () => {
                   <value.icon className="w-8 h-8" />
                 </div>
                 <h4 className="text-lg font-bold mb-2 text-foreground">{value.title}</h4>
-                <p className="text-sm text-muted-foreground">{value.description}</p>
+                <p className="text-sm text-card-foreground">{value.description}</p>
               </CardContent>
             </Card>
           ))}

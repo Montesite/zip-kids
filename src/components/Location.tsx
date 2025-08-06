@@ -1,3 +1,4 @@
+
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { MapPin, Clock, Phone, Navigation } from 'lucide-react';
@@ -24,10 +25,10 @@ const Location = () => {
       </div>
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold mb-4">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-4 text-white">
             Nossa <span className="bg-gradient-primary bg-clip-text text-transparent">Localização</span>
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto">
             Venha nos visitar e conhecer pessoalmente nossos produtos
           </p>
         </div>
@@ -43,7 +44,7 @@ const Location = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold mb-2 text-foreground">Endereço</h3>
-                    <p className="text-muted-foreground">
+                    <p className="text-card-foreground">
                       Rua Madre Paulina, 240<br />
                       Nova Esperança<br />
                       Laranjal do Jari - AP
@@ -61,10 +62,10 @@ const Location = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold mb-2 text-foreground">Contato</h3>
-                    <p className="text-muted-foreground mb-2">
+                    <p className="text-card-foreground mb-2">
                       <strong>WhatsApp:</strong> (96) 99177-6804
                     </p>
-                    <p className="text-muted-foreground">
+                    <p className="text-card-foreground">
                       <strong>Email:</strong> fabiola.ljari@hotmail.com
                     </p>
                   </div>
@@ -80,7 +81,7 @@ const Location = () => {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold mb-2 text-foreground">Horário de Funcionamento</h3>
-                    <div className="space-y-1 text-muted-foreground">
+                    <div className="space-y-1 text-card-foreground">
                       <p><strong>Segunda a Sexta:</strong> 8h às 18h</p>
                       <p><strong>Sábado:</strong> 8h às 16h</p>
                       <p><strong>Domingo:</strong> Fechado</p>
@@ -137,7 +138,7 @@ const Location = () => {
                       <div className="w-3 h-3 bg-brand-green rounded-full animate-pulse"></div>
                       <span className="text-sm font-medium text-foreground">Zip Kids</span>
                     </div>
-                    <p className="text-xs text-muted-foreground">Rua Madre Paulina, 240</p>
+                    <p className="text-xs text-card-foreground">Rua Madre Paulina, 240</p>
                   </div>
                 </div>
               </CardContent>
