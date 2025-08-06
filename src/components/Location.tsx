@@ -14,8 +14,15 @@ const Location = () => {
   };
 
   return (
-    <section id="localizacao" className="py-20 bg-background">
-      <div className="container mx-auto px-4">
+    <section id="localizacao" className="py-20 bg-black/80 backdrop-blur-sm relative overflow-hidden">
+      {/* Paint Splashes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-16 right-20 w-20 h-20 bg-brand-pink/25 rounded-full animate-float"></div>
+        <div className="absolute bottom-28 left-24 w-16 h-16 bg-brand-blue/30 rounded-full animate-pulse"></div>
+        <div className="absolute top-1/2 left-16 w-18 h-18 bg-brand-yellow/20 rounded-full animate-bounce-slow"></div>
+        <div className="absolute bottom-12 right-32 w-14 h-14 bg-primary/35 rounded-full animate-float"></div>
+      </div>
+      <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">
             Nossa <span className="bg-gradient-primary bg-clip-text text-transparent">Localização</span>

@@ -10,7 +10,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-background via-muted/30 to-background">
+    <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-black/80 backdrop-blur-sm">
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-20 left-10 w-20 h-20 bg-brand-blue/20 rounded-full animate-float"></div>

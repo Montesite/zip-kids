@@ -30,8 +30,16 @@ const About = () => {
   ];
 
   return (
-    <section id="sobre" className="py-20 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section id="sobre" className="py-20 bg-black/80 backdrop-blur-sm relative overflow-hidden">
+      {/* Paint Splashes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-10 left-20 w-16 h-16 bg-brand-pink/30 rounded-full animate-pulse"></div>
+        <div className="absolute top-40 right-10 w-20 h-20 bg-brand-blue/25 rounded-full animate-float"></div>
+        <div className="absolute bottom-20 left-10 w-12 h-12 bg-brand-yellow/35 rounded-full animate-bounce-slow"></div>
+        <div className="absolute bottom-40 right-20 w-18 h-18 bg-brand-green/20 rounded-full animate-float"></div>
+        <div className="absolute top-60 left-1/3 w-14 h-14 bg-primary/25 rounded-full animate-pulse"></div>
+      </div>
+      <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">
             Sobre a <span className="bg-gradient-primary bg-clip-text text-transparent">Zip Kids</span>

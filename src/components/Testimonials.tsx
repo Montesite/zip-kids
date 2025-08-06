@@ -48,8 +48,16 @@ const Testimonials = () => {
   ];
 
   return (
-    <section id="depoimentos" className="py-20 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section id="depoimentos" className="py-20 bg-black/80 backdrop-blur-sm relative overflow-hidden">
+      {/* Paint Splashes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-14 left-24 w-22 h-22 bg-brand-green/25 rounded-full animate-pulse"></div>
+        <div className="absolute top-1/3 right-12 w-16 h-16 bg-brand-yellow/30 rounded-full animate-float"></div>
+        <div className="absolute bottom-24 left-12 w-20 h-20 bg-brand-blue/20 rounded-full animate-bounce-slow"></div>
+        <div className="absolute bottom-60 right-28 w-14 h-14 bg-brand-pink/35 rounded-full animate-pulse"></div>
+        <div className="absolute top-2/3 left-1/2 w-18 h-18 bg-primary/20 rounded-full animate-float"></div>
+      </div>
+      <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold mb-4">
             O que nossos <span className="bg-gradient-primary bg-clip-text text-transparent">Clientes</span> dizem
