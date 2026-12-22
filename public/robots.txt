@@ -10,8 +10,7 @@ Disallow: /*.json$
 Disallow: /api/
 
 # Sitemaps
-Sitemap: https://zipkids.com.br/sitemap.xml
-
+Sitemap: https://zipkidsstore.com.br/sitemap.xml
 # Specific bots
 User-agent: Googlebot
 Allow: /
